@@ -34,6 +34,11 @@ const nextConfig = {
         destination: 'https://www.heyberkshire.com/:path*',
         permanent: true,
       },
+      {
+        source: '/google-business',
+        destination: '/contact',
+        permanent: true,
+      },
       // Consolidate guide/amenities URLs onto the definitive LMH page
       {
         source: '/guide',

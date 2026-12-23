@@ -205,7 +205,7 @@ export default async function Home() {
             <p className="mt-6 text-blue-200 text-sm">
               Dr. Jan Duffy | License S.0197614.LLC | Berkshire Hathaway HomeServices Nevada Properties ·{" "}
               <Link href="/contact" className="underline hover:text-white">
-                Contact & directions
+                Contact
               </Link>
             </p>
           </div>

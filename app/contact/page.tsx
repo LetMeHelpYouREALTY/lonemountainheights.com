@@ -11,7 +11,7 @@ import { calendlyUrl } from "@/lib/calendly";
 export const metadata: Metadata = {
   title: "Contact Dr. Jan Duffy | Berkshire Hathaway HomeServices Las Vegas",
   description:
-    "Contact Dr. Jan Duffy at Berkshire Hathaway HomeServices Nevada Properties. Schedule an appointment, get directions, or call (702) 500-1942. Las Vegas, Henderson, Summerlin real estate expert.",
+    "Contact Dr. Jan Duffy at Berkshire Hathaway HomeServices Nevada Properties. Schedule an appointment or call (702) 500-1942. Las Vegas, Henderson, Summerlin real estate expert.",
   keywords: [
     "contact real estate agent Las Vegas",
     "Berkshire Hathaway contact",
@@ -168,7 +168,7 @@ export default async function ContactPage() {
                   <h2 className="text-2xl font-bold mb-2">Schedule an Appointment</h2>
                   <p className="text-blue-100">
                     Book a time that works for you—phone consultation, property showing, 
-                    or in-person meeting at our office.
+                    or in-person meeting.
                   </p>
                 </div>
                 <CalendlyWidget url={scheduleUrl} height="600px" />

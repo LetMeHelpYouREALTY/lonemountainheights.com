@@ -486,11 +486,6 @@ export default async function LoneMountainHeightsPage() {
                   Las Vegas market report
                 </Link>
               </li>
-              <li>
-                <Link href="/google-business" className="hover:underline">
-                  Google Business Profile / NAP
-                </Link>
-              </li>
             </ul>
           </section>
 
